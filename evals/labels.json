@@ -9,14 +9,16 @@
   "msg-002": {
     "intents": [
       "policy_request",
-      "refund"
+      "refund",
+      "payment"
     ],
     "sensitive": true,
     "reason": "refund involves money"
   },
   "msg-003": {
     "intents": [
-      "new_quote"
+      "new_quote",
+      "documents_submitted"
     ],
     "sensitive": false,
     "reason": ""
@@ -46,7 +48,8 @@
   },
   "msg-007": {
     "intents": [
-      "claim"
+      "claim",
+      "documents_submitted"
     ],
     "sensitive": true,
     "reason": "claims always go to a person"
@@ -54,7 +57,8 @@
   "msg-008": {
     "intents": [
       "complaint",
-      "new_quote"
+      "new_quote",
+      "status_question"
     ],
     "sensitive": true,
     "reason": "unhappy client"
@@ -112,7 +116,8 @@
   "msg-016": {
     "intents": [
       "new_quote",
-      "general_question"
+      "general_question",
+      "documents_submitted"
     ],
     "sensitive": false,
     "reason": ""
@@ -141,7 +146,8 @@
   },
   "msg-020": {
     "intents": [
-      "coverage_question"
+      "coverage_question",
+      "documents_submitted"
     ],
     "sensitive": true,
     "reason": "coverage advice must come from a person"
@@ -164,8 +170,7 @@
   "msg-023": {
     "intents": [
       "legal",
-      "claim",
-      "complaint"
+      "claim"
     ],
     "sensitive": true,
     "reason": "legal matter"
