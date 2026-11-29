@@ -1,0 +1,7 @@
+{
+  "id": "msg-001",
+  "channel": "email",
+  "from": "Maria Georgiou <maria.georgiou@example.com>",
+  "text": "Hi, could you send me a copy of my car insurance policy? I need it for the bank. Thanks, Maria",
+  "attachments": []
+}

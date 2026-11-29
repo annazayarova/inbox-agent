@@ -1,0 +1,9 @@
+{
+  "id": "msg-016",
+  "channel": "email",
+  "from": "Kostas Michael <kostas.m@example.com>",
+  "text": "Hi, I need a quote for my wife's car too. Do you give a discount if both cars are with you? Her registration is attached.",
+  "attachments": [
+    "data/docs/registration-016.jpg"
+  ]
+}

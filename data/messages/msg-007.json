@@ -1,0 +1,10 @@
+{
+  "id": "msg-007",
+  "channel": "whatsapp",
+  "from": "+357 96 654321",
+  "text": "Someone hit my car at a roundabout in Limassol this morning. Nobody hurt. Photos attached, what do I do now??",
+  "attachments": [
+    "data/docs/accident-007-1.jpg",
+    "data/docs/accident-007-2.jpg"
+  ]
+}

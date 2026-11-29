@@ -1,0 +1,7 @@
+{
+  "id": "msg-002",
+  "channel": "email",
+  "from": "Andreas Christou <andreas.c@example.com>",
+  "text": "Hello, please send me my home insurance policy. Also I was charged twice last month, can you refund the second payment?",
+  "attachments": []
+}

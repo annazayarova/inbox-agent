@@ -1,0 +1,32 @@
+{
+  "name": "inbox-agent",
+  "version": "1.0.0",
+  "description": "A supervised AI inbox agent: it reads client messages, extracts client data from attachments, drafts replies, and lets a human approve anything risky. Built with TypeScript, the Claude API, Supabase and Next.js.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/annazayarova/inbox-agent.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/annazayarova/inbox-agent/issues"
+  },
+  "homepage": "https://github.com/annazayarova/inbox-agent#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

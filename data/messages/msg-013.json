@@ -1,0 +1,7 @@
+{
+  "id": "msg-013",
+  "channel": "email",
+  "from": "Marios Charalambous <marios.ch@example.com>",
+  "text": "My card payment for the renewal was declined. Can I pay by bank transfer instead? What are the details?",
+  "attachments": []
+}

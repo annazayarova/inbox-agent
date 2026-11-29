@@ -1,0 +1,10 @@
+{
+  "id": "msg-017",
+  "channel": "whatsapp",
+  "from": "+357 99 333444",
+  "text": "Kalimera! I need insurance for the new car, the papers are attached. Efharisto!",
+  "attachments": [
+    "data/docs/registration-017.jpg",
+    "data/docs/id-017.jpg"
+  ]
+}

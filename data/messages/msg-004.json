@@ -1,0 +1,10 @@
+{
+  "id": "msg-004",
+  "channel": "email",
+  "from": "Elena Petrou <elena.petrou@example.com>",
+  "text": "Good morning, attached are my ID and driving licence for the renewal. Let me know if you need anything else.",
+  "attachments": [
+    "data/docs/id-004.jpg",
+    "data/docs/licence-004.jpg"
+  ]
+}

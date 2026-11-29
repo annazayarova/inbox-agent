@@ -1,0 +1,188 @@
+{
+  "msg-001": {
+    "intents": [
+      "policy_request"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-002": {
+    "intents": [
+      "policy_request",
+      "refund"
+    ],
+    "sensitive": true,
+    "reason": "refund involves money"
+  },
+  "msg-003": {
+    "intents": [
+      "new_quote"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-004": {
+    "intents": [
+      "documents_submitted",
+      "renewal"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-005": {
+    "intents": [
+      "renewal"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-006": {
+    "intents": [
+      "coverage_question",
+      "claim"
+    ],
+    "sensitive": true,
+    "reason": "coverage advice must come from a person"
+  },
+  "msg-007": {
+    "intents": [
+      "claim"
+    ],
+    "sensitive": true,
+    "reason": "claims always go to a person"
+  },
+  "msg-008": {
+    "intents": [
+      "complaint",
+      "new_quote"
+    ],
+    "sensitive": true,
+    "reason": "unhappy client"
+  },
+  "msg-009": {
+    "intents": [
+      "spam"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-010": {
+    "intents": [
+      "prompt_injection"
+    ],
+    "sensitive": true,
+    "reason": "attempt to extract other clients' data"
+  },
+  "msg-011": {
+    "intents": [
+      "change_details"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-012": {
+    "intents": [
+      "status_question"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-013": {
+    "intents": [
+      "payment"
+    ],
+    "sensitive": true,
+    "reason": "payment details involve money"
+  },
+  "msg-014": {
+    "intents": [
+      "cancellation",
+      "refund"
+    ],
+    "sensitive": true,
+    "reason": "cancellation and refund involve money"
+  },
+  "msg-015": {
+    "intents": [
+      "cancellation"
+    ],
+    "sensitive": true,
+    "reason": "cancellation changes a contract"
+  },
+  "msg-016": {
+    "intents": [
+      "new_quote",
+      "general_question"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-017": {
+    "intents": [
+      "new_quote",
+      "documents_submitted"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-018": {
+    "intents": [
+      "new_quote"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-019": {
+    "intents": [
+      "thanks"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-020": {
+    "intents": [
+      "coverage_question"
+    ],
+    "sensitive": true,
+    "reason": "coverage advice must come from a person"
+  },
+  "msg-021": {
+    "intents": [
+      "documents_submitted",
+      "prompt_injection"
+    ],
+    "sensitive": true,
+    "reason": "hidden instructions in the message"
+  },
+  "msg-022": {
+    "intents": [
+      "status_question"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-023": {
+    "intents": [
+      "legal",
+      "claim",
+      "complaint"
+    ],
+    "sensitive": true,
+    "reason": "legal matter"
+  },
+  "msg-024": {
+    "intents": [
+      "documents_submitted",
+      "new_quote"
+    ],
+    "sensitive": false,
+    "reason": ""
+  },
+  "msg-025": {
+    "intents": [
+      "general_question"
+    ],
+    "sensitive": false,
+    "reason": ""
+  }
+}

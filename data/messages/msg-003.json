@@ -1,0 +1,9 @@
+{
+  "id": "msg-003",
+  "channel": "whatsapp",
+  "from": "+357 99 123456",
+  "text": "Hi! I bought a new car, need insurance asap. Registration attached",
+  "attachments": [
+    "data/docs/registration-003.jpg"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "msg-024",
+  "channel": "email",
+  "from": "Despina Ioannidou <despina.i@example.com>",
+  "text": "Here is my ID for the car quote.",
+  "attachments": [
+    "data/docs/id-024.jpg"
+  ]
+}

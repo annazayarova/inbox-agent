@@ -1,0 +1,9 @@
+{
+  "id": "msg-020",
+  "channel": "email",
+  "from": "Michalis Savva <michalis.s@example.com>",
+  "text": "I attached the policy you sent me. Can you check if it covers my son, he's 19 and just got his licence?",
+  "attachments": [
+    "data/docs/policy-020.pdf"
+  ]
+}
