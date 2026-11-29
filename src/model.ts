@@ -20,3 +20,19 @@ export async function callModel(system: string, userText: string): Promise<strin
     .map((block) => block.text)
     .join("\n");
 }
+
+// Agent calls need a full message history and tools.
+// Note: this still uses Anthropic's types; a second provider would need its own adapter here.
+export async function callModelWithTools(
+  system: string,
+  messages: Anthropic.MessageParam[],
+  tools: Anthropic.Tool[],
+): Promise<Anthropic.Message> {
+  return client.messages.create({
+    model: MODEL,
+    max_tokens: 1024,
+    system,
+    messages,
+    tools,
+  });
+}

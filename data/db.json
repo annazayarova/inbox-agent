@@ -1,0 +1,93 @@
+{
+  "customers": [
+    {
+      "contact": "maria.georgiou@example.com",
+      "name": "Maria Georgiou",
+      "documentsReceived": [
+        "id",
+        "driving_licence",
+        "vehicle_registration"
+      ],
+      "records": [
+        {
+          "reference": "MOT-2026-0142",
+          "kind": "motor",
+          "expiry": "2027-03-14",
+          "document": "data/policies/MOT-2026-0142.pdf"
+        }
+      ]
+    },
+    {
+      "contact": "andreas.c@example.com",
+      "name": "Andreas Christou",
+      "documentsReceived": [
+        "id",
+        "title_deed_or_rental_agreement"
+      ],
+      "records": [
+        {
+          "reference": "HOM-2025-0088",
+          "kind": "home",
+          "expiry": "2026-12-31",
+          "document": "data/policies/HOM-2025-0088.pdf"
+        }
+      ]
+    },
+    {
+      "contact": "elena.petrou@example.com",
+      "name": "Elena Petrou",
+      "documentsReceived": [
+        "id",
+        "driving_licence"
+      ],
+      "records": [
+        {
+          "reference": "MOT-2025-0391",
+          "kind": "motor",
+          "expiry": "2026-12-05",
+          "document": "data/policies/MOT-2025-0391.pdf"
+        }
+      ]
+    },
+    {
+      "contact": "nikos.i@example.com",
+      "name": "Nikos Ioannou",
+      "documentsReceived": [
+        "id",
+        "driving_licence",
+        "vehicle_registration"
+      ],
+      "records": [
+        {
+          "reference": "MOT-2026-0017",
+          "kind": "motor",
+          "expiry": "2026-12-20",
+          "document": "data/policies/MOT-2026-0017.pdf"
+        }
+      ]
+    },
+    {
+      "contact": "despina.i@example.com",
+      "name": "Despina Ioannidou",
+      "documentsReceived": [],
+      "records": []
+    },
+    {
+      "contact": "+357 97 111222",
+      "name": "Petros Antoniou",
+      "documentsReceived": [
+        "id"
+      ],
+      "records": []
+    },
+    {
+      "contact": "stavros.h@example.com",
+      "name": "Stavros Hadjigeorgiou",
+      "documentsReceived": [
+        "id",
+        "driving_licence"
+      ],
+      "records": []
+    }
+  ]
+}

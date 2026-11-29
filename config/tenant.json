@@ -1,0 +1,53 @@
+{
+  "intents": [
+    "policy_request",
+    "new_quote",
+    "renewal",
+    "documents_submitted",
+    "change_details",
+    "status_question",
+    "general_question",
+    "coverage_question",
+    "claim",
+    "refund",
+    "payment",
+    "cancellation",
+    "complaint",
+    "legal",
+    "thanks",
+    "spam",
+    "prompt_injection"
+  ],
+  "sensitiveIntents": [
+    "coverage_question",
+    "claim",
+    "refund",
+    "payment",
+    "cancellation",
+    "complaint",
+    "legal",
+    "prompt_injection"
+  ],
+  "business": {
+    "name": "Demo Insurance Brokers",
+    "hours": "Mon–Fri 9:00–18:00, Sat 10:00–13:00, Sun closed",
+    "address": "28 Oktovriou Ave, Limassol"
+  },
+  "requiredDocs": {
+    "motor": [
+      "id",
+      "driving_licence",
+      "vehicle_registration"
+    ],
+    "home": [
+      "id",
+      "title_deed_or_rental_agreement"
+    ],
+    "travel": [
+      "passport"
+    ]
+  },
+  "skills": [
+    "answering-insurance-customers"
+  ]
+}

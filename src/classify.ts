@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { callModel } from "./model";
 
-type Message = {
+export type Message = {
   id: string;
   channel: string;
   from: string;
@@ -20,7 +20,7 @@ export type Classification = {
   reason: string;
 };
 
-const domain: DomainConfig = JSON.parse(readFileSync("config/insurance.json", "utf8"));
+const domain: DomainConfig = JSON.parse(readFileSync("config/tenant.json", "utf8"));
 const promptTemplate = readFileSync("src/prompts/classify.md", "utf8");
 
 export async function classify(message: Message): Promise<Classification> {
