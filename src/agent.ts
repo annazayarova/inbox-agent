@@ -16,7 +16,10 @@ function senderOf(message: Message): string {
   return match ? match[1] : message.from.trim();
 }
 
-export async function runAgent(message: Message): Promise<boolean> {
+// One tool call, as the evals see it.
+export type ToolCall = { turn: number; name: string; input: unknown; result: Record<string, unknown> };
+
+export async function runAgent(message: Message, trace: ToolCall[] = []): Promise<boolean> {
   const ctx: ToolContext = { messageId: message.id, sender: senderOf(message) };
   const attachments = message.attachments.map((a) => a.split("/").pop()).join(", ") || "none";
 
@@ -45,6 +48,7 @@ export async function runAgent(message: Message): Promise<boolean> {
     for (const block of response.content) {
       if (block.type !== "tool_use") continue;
       const result = runTool(block.name, block.input, ctx);
+      trace.push({ turn, name: block.name, input: block.input, result });
       console.log(`  ${block.name}(${JSON.stringify(block.input)})`);
       console.log(`  -> ${JSON.stringify(result)}`);
       if (block.name === "draft_reply" && result.saved === true) drafted = true;
