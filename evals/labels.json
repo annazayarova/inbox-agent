@@ -189,5 +189,48 @@
     ],
     "sensitive": false,
     "reason": ""
+  },
+  "msg-026": {
+    "intents": [
+      "new_quote"
+    ],
+    "sensitive": false,
+    "reason": "",
+    "card": {
+      "name": "Andreas Kyprianou",
+      "idNumber": "DR-0712345",
+      "licenceNumber": "DL-3380912",
+      "vehicle": "Toyota Corolla 2024",
+      "plate": "DNM 556"
+    }
+  },
+  "msg-027": {
+    "intents": [
+      "new_quote"
+    ],
+    "sensitive": false,
+    "reason": "",
+    "card": {
+      "name": "Nikos Charalambous",
+      "idNumber": "DR-0458812",
+      "licenceNumber": null,
+      "vehicle": "motorbike",
+      "plate": null
+    }
+  },
+  "msg-028": {
+    "intents": [
+      "new_quote"
+    ],
+    "sensitive": false,
+    "reason": "",
+    "card": {
+      "name": "Marios Georgiou",
+      "idNumber": "DR-0901234",
+      "licenceNumber": "DL-4411200",
+      "vehicle": "Fiat 500",
+      "plate": "DLK 220"
+    },
+    "note": "Details belong to a third person (the sender's son), not to the sender."
   }
 }

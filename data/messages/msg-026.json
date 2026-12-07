@@ -1,0 +1,7 @@
+{
+  "id": "msg-026",
+  "channel": "email",
+  "from": "Andreas Kyprianou <andreas.kyp@example.com>",
+  "text": "Hi, I'd like a quote for car insurance. My details:\nName: Andreas Kyprianou\nID number: DR-0712345\nDriving licence: DL-3380912\nCar: Toyota Corolla 2024, plate DNM 556\nThanks",
+  "attachments": []
+}
